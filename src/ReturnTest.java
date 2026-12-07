@@ -25,8 +25,8 @@ public class ReturnTest {
         
         member = new Member("test@test.test", "EEE123456", "bobby");
         member2 = new Member("test@test.test", "EXE123456", "billy");
-        item = new Item("author", "description", "123-456-789", "1", "book", "title", itemCount);
-        item2 = new Item("author", "description", "123-456-789", "2", "book", "title", item2Count);
+        item = new Item("author", "description", "123-456-789", "1", "Test Book", "title", itemCount);
+        item2 = new Item("author", "description", "123-456-789", "2", "Test Book 2", "title", item2Count);
 
         Loan loan = new Loan(member2, item);
         loan.submitSelf();

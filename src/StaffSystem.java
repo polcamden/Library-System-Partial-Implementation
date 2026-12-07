@@ -10,6 +10,7 @@ public class StaffSystem {
             }
 
             cart = new BorrowCart(member);
+            System.out.println("Borrow Cart Started");
         }else{
             System.err.println("A cart is already open");
         }
@@ -24,6 +25,7 @@ public class StaffSystem {
             }
 
             cart = new ReturnCart(member);
+            System.out.println("Return Cart Started");
         }else{
             System.err.println("A cart is already open");
         }
@@ -41,6 +43,7 @@ public class StaffSystem {
         
         if(item != null){
             cart.addItem(item);
+            System.out.println("Item " + item.getTitle() + " added");
         }else{
             System.err.println("Item not found in catalog");
         }
@@ -55,9 +58,34 @@ public class StaffSystem {
         boolean result = cart.confirm();
 
         if(result){
+            String n = cart.getClass().getName();
+            System.out.println(
+                "Items " + 
+                n.substring(0, Math.max(0, n.length() - 4)) +
+                "ed"
+            );
+
             cart = null;
         }else{
             System.err.println("Could not submit cart");
         }
+    }
+
+    public void addItemToCatalog(
+        String title, 
+        String author, 
+        String itemType, 
+        String description, 
+        String ISBN, 
+        int totalCopies){
+
+    }
+
+    public void stockItemInCatalog(String itemID, int quatity){
+
+    }
+
+    public void removeItemFromCatalog(String itemID){
+
     }
 }

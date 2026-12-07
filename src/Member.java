@@ -22,8 +22,16 @@ public class Member {
         loans.add(loan);
     }
 
+    public void addReservation(Reservation reservation){
+        reservations.add(reservation);
+    }
+
     public void removeLoan(Loan loan){
         loans.remove(loan);
+    }
+
+    public void removeReservation(Reservation reservation){
+        reservations.remove(reservation);
     }
 
     public String getMemberId() {

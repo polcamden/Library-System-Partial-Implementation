@@ -22,8 +22,8 @@ public class BorrowTest {
         originalErr = System.err;
 
         member = new Member("test@test.test", "EEE123456", "bobby");
-        item = new Item("author", "description", "123-456-789", "1", "book", "title", itemCount);
-        item2 = new Item("author", "description", "123-456-789", "2", "book", "title", 0);
+        item = new Item("author", "description", "123-456-789", "1", "book", "Test Book", itemCount);
+        item2 = new Item("author", "description", "123-456-789", "2", "book", "Test Book 2", 0);
 
         MemberManager.resetInstance();
         Catalog.resetInstance();
